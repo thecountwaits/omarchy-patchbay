@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "thecountwaits.patchbay",
+  "name": "Patchbay",
+  "version": "1.0.0",
+  "author": "thecountwaits",
+  "license": "MIT",
+  "description": "A tactile, theme-native PipeWire modular audio patchbay right inside the Omarchy bar — pull glowing patch cables between apps, mics, speakers, and 1-click virtual buses.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Patchbay",
+    "description": "Visual PipeWire audio cable patchbay, virtual bus spawner, and routing scenes.",
+    "category": "Audio",
+    "aliases": [
+      "pipewire",
+      "audio router",
+      "cables",
+      "virtual bus"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "showPatchCount": true,
+      "showHardwareMonitors": false,
+      "animateSignal": true
+    },
+    "schema": [
+      {
+        "key": "showPatchCount",
+        "type": "boolean",
+        "label": "Show active cable count in the bar",
+        "defaultValue": true
+      },
+      {
+        "key": "showHardwareMonitors",
+        "type": "boolean",
+        "label": "Show hardware output monitors as sources",
+        "defaultValue": false
+      },
+      {
+        "key": "animateSignal",
+        "type": "boolean",
+        "label": "Animate signal pulses along live running cables",
+        "defaultValue": true
+      }
+    ]
+  }
+}

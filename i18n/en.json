@@ -1,0 +1,55 @@
+{
+  "title": "PATCHBAY",
+  "tooltip.idle": "Patchbay — click to route PipeWire audio",
+  "tooltip.active": {
+    "one": "Patchbay — %1 active patch cable",
+    "other": "Patchbay — %1 active patch cables"
+  },
+  "badge.patches": {
+    "one": "%1 PATCH",
+    "other": "%1 PATCHES"
+  },
+  "badge.preview": "PREVIEW",
+  "col.sources": "SOURCES  ·  OUT",
+  "col.well": "PATCH WELL",
+  "col.destinations": "IN  ·  DESTINATIONS",
+  "btn.newBus": "+ BUS",
+  "btn.scenes": "SCENES",
+  "btn.monitors": "MON",
+  "btn.refresh": "Refresh graph",
+  "btn.unplug": "UNPLUG",
+  "btn.saveScene": "SAVE CURRENT",
+  "btn.deleteBus": "Remove virtual bus",
+  "btn.mute": "Toggle mute",
+  "scene.placeholder": "Scene name (e.g. Call + Music)",
+  "scene.empty": "No saved patch scenes yet. Wire your cables and save a snapshot.",
+  "scene.cables": {
+    "one": "%1 cable",
+    "other": "%1 cables"
+  },
+  "scene.buses": {
+    "one": "%1 bus",
+    "other": "%1 buses"
+  },
+  "state.live": "LIVE",
+  "state.idle": "IDLE",
+  "state.hw": "HW",
+  "state.app": "APP",
+  "state.bus": "BUS",
+  "state.default": "DEFAULT",
+  "state.muted": "MUTED",
+  "state.monitor": "MON",
+  "armed.banner": "PATCHING FROM %1  —  CLICK ANY DESTINATION JACK OR PRESS ESC",
+  "empty.sources": "No active audio sources",
+  "empty.destinations": "No audio destinations",
+  "empty.hint": "Quiet desk — drag Mic to Headphones to monitor, or click + BUS to create a virtual studio bus.",
+  "error.pipewire": "Could not reach PipeWire. Ensure pipewire and pw-dump are running.",
+  "status.busCreated": "Created virtual bus: %1",
+  "status.busRemoved": "Removed virtual bus: %1",
+  "status.linked": "Patched %1 → %2",
+  "status.unlinked": "Unplugged %1 → %2",
+  "status.sceneSaved": "Saved scene: %1",
+  "status.sceneApplied": "Recalled %1 (%2 patched)",
+  "status.sceneDeleted": "Deleted scene: %1",
+  "footer.hints": "Drag jack or Space to patch  ·  M mute  ·  V new bus  ·  S scenes  ·  X unplug"
+}
